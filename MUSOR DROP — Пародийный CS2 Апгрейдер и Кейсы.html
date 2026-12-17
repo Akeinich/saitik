@@ -1,1 +1,1 @@
-py -c "import pyodbc; print(pyodbc.drivers())"
+py -c "import pyodbc; c=pyodbc.connect(r'DRIVER={ODBC Driver 17 for SQL Server};SERVER=ET_SERVER\STUD2023;DATABASE=IP_33_06;UID=IP_33_06;PWD=ТВОЙ_ПАРОЛЬ;TrustServerCertificate=yes'); print('OK, DB:', c.cursor().execute('SELECT DB_NAME()').fetchone()[0]); c.close()"
